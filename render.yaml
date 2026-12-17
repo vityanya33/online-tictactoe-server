@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: tictactoe-ws-server
+    runtime: python
+    rootDir: server
+    buildCommand: ""
+    startCommand: "python3 server.py"
+    healthCheckPath: /health
+    plan: free
